@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="800,600" caption="0,0,0,40">
+  <VBox>
+    <HBox height="40" bkcolor="#FF2B2B2B">
+      <Label name="title" text="插件化可视化编辑器" valign="vcenter" padding="10,0,0,0" textcolor="#FFFFFFFF" font="1"/>
+    </HBox>
+    <VBox padding="20">
+      <Button name="node_demo_btn" text="Node组件联动" height="40" margin="0,0,0,10" bkcolor="#FF0078D4" textcolor="#FFFFFFFF"/>
+      <Button name="editor_btn" text="页面编辑器" height="40" margin="0,0,0,10" bkcolor="#FF0078D4" textcolor="#FFFFFFFF"/>
+      <Button name="page_list_btn" text="页面列表" height="40" margin="0,0,0,10" bkcolor="#FF0078D4" textcolor="#FFFFFFFF"/>
+      <Button name="load_plugin_btn" text="加载插件" height="40" margin="0,0,0,10" bkcolor="#FF0078D4" textcolor="#FFFFFFFF"/>
+    </VBox>
+  </VBox>
+</Window>
