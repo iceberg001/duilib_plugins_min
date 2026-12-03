@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="960,640" min_size="640,400"
+        caption="0,0,0,38" use_system_caption="false"
+        sys_menu="true" sys_menu_rect="0,0,38,38"
+        shadow_type="default" shadow_attached="true" size_box="4,4,4,4">
+    <VBox bkcolor="bg_window_main">
+        <HBox name="window_title_bar" width="stretch" height="38" bkcolor="bg_titlebar">
+            <Label text="插件组件示例 - Plugin Center" valign="center" margin="12,0,0,0" mouse_enabled="false"/>
+            <Control />
+            <HBox width="auto" height="38" valign="center">
+                <Button class="btn_wnd_min_11" height="32" width="40" name="btn_window_min" margin="0,2,0,2"/>
+                <Box height="stretch" width="40" margin="0,2,0,2">
+                    <Button class="btn_wnd_max_11" height="32" width="stretch" name="btn_window_max"/>
+                    <Button class="btn_wnd_restore_11" height="32" width="stretch" name="btn_window_restore" visible="false"/>
+                </Box>
+                <Button class="btn_wnd_close_11" height="stretch" width="40" name="btn_window_close" margin="0,0,0,2"/>
+            </HBox>
+        </HBox>
+
+        <HBox height="52" bkcolor="bg_container" padding="12,0,12,0" child_margin_x="10" valign="center">
+            <Button class="btn_global_blue_80x30" name="btn_plugin_center" text="插件中心" width="100" height="32"/>
+            <Button class="btn_global_red_80x30" name="btn_split_h" text="水平切当前" width="100" height="32"/>
+            <Button class="btn_global_red_80x30" name="btn_split_v" text="垂直切当前" width="100" height="32"/>
+            <Button class="btn_global_red_80x30" name="btn_reset" text="重置布局" width="90" height="32"/>
+            <Label text="点击面板切换活动面板；拖动蓝色分隔条调整大小；切分按钮可在当前面板内继续嵌套" margin="20,0,0,0" mouse_enabled="false"/>
+        </HBox>
+
+        <Box name="content_area" bkcolor="bg_container" padding="10"/>
+    </VBox>
+</Window>

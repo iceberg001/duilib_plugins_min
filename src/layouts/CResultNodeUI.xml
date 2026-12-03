@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <VBox padding="16,16,16,16">
+        <Label text="插件 B / 结果节点" font="system_bold_16" height="32"/>
+        <Label text="等待插件 A 的加法节点广播消息…" height="28"/>
+        <HBox height="44">
+            <RichEdit name="result_value" text="0" readonly="true" single_line="true"
+                      bkcolor="#FFFFF3E0" border_size="1" bordercolor="#FFFF9800"
+                      width="160" height="36"/>
+            <Label text="← 来自插件 A 的 add_result" height="36" valign="center"/>
+        </HBox>
+    </VBox>
+</Window>

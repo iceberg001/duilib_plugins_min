@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <VBox padding="16,16,16,16">
+        <Label text="插件 A / 时钟组件" font="system_bold_16" height="32"/>
+        <Label name="clock_time" height="56" bkcolor="#FF102A43" text_color="#FF66E0FF"
+               font="system_bold_22" text_align="hcenter,vcenter"/>
+    </VBox>
+</Window>

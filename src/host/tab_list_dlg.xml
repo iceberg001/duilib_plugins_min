@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="520,470" min_size="440,380"
+        caption="0,0,0,38" use_system_caption="false"
+        shadow_type="default" shadow_attached="true" size_box="4,4,4,4">
+    <!-- 列表行样式：ListBoxItem 只有设置了 selected_* 颜色才会绘制选中背景 -->
+    <Class name="demo_list_row"
+           height="30" text_padding="10,0,10,0"
+           text_color="#FF1F2329"
+           hovered_color="#FFF2F6FB"
+           pressed_color="#FFE8EEF7"
+           fade_hovered="false"
+           selected_normal_color="#FF4A90E2"
+           selected_normal_color_margin="2,1,2,1" selected_normal_color_round="4,4"
+           selected_hovered_color="#FF357ABD"
+           selected_hovered_color_margin="2,1,2,1" selected_hovered_color_round="4,4"
+           selected_text_color="#FFFFFFFF"/>
+    <VBox bkcolor="bg_window_main">
+        <HBox name="window_title_bar" width="stretch" height="38" bkcolor="bg_titlebar">
+            <Label text="打开页签" valign="center" margin="12,0,0,0" mouse_enabled="false"/>
+            <Control />
+            <Button class="btn_wnd_close_11" height="stretch" width="40" name="btn_window_close" margin="0,0,0,2"/>
+        </HBox>
+
+        <VBox padding="12" child_margin="8">
+            <Label text="已保存的页签（单击选中，双击直接打开）" height="24" mouse_enabled="false"/>
+            <VListBox name="tab_list" bkcolor="#FFFFFFFF" border_size="1" bordercolor="#FFD0D7DE"
+                      vscrollbar="true" height="270"/>
+
+            <HBox height="32" child_margin_x="8">
+                <Button class="btn_global_blue_80x30" name="btn_open" text="打开页签" width="100" height="32"/>
+                <Button class="btn_global_white_80x30" name="btn_browse" text="浏览配置..." width="110" height="32"/>
+                <Button class="btn_global_white_80x30" name="btn_delete" text="删除" width="80" height="32"/>
+                <Control />
+                <Button class="btn_global_white_80x30" name="btn_refresh" text="刷新" width="80" height="32"/>
+            </HBox>
+
+            <Label name="hint" text="目录：config\tabs" height="24" mouse_enabled="false"/>
+        </VBox>
+    </VBox>
+</Window>

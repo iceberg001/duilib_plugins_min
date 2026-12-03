@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <VBox padding="16,16,16,16">
+        <Label text="插件 A / 加法节点（跨插件消息）" font="system_bold_16" height="32"/>
+        <Label text="输入两个数，点击计算，结果会广播给插件 B；下方显示来自插件 B 的文本消息" height="28"/>
+        <HBox height="40" child_margin_x="8">
+            <RichEdit name="add_input_a" text="12" number_only="true" single_line="true"
+                      bkcolor="#FFFFFFFF" border_size="1" bordercolor="#FFAAAAAA"
+                      width="90" height="32"/>
+            <Label text="+" width="20" height="32" text_align="hcenter,vcenter"/>
+            <RichEdit name="add_input_b" text="30" number_only="true" single_line="true"
+                      bkcolor="#FFFFFFFF" border_size="1" bordercolor="#FFAAAAAA"
+                      width="90" height="32"/>
+            <Button class="btn_global_blue_80x30" name="add_calc" text="计算"
+                    width="80" height="32"/>
+        </HBox>
+        <Label name="add_note" text="来自插件 B 的文本：（尚未收到）" height="40"
+               bkcolor="#FFE8F5E9" text_color="#FF1B5E20" padding="8,8,8,8"/>
+    </VBox>
+</Window>

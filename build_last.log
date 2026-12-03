@@ -1,0 +1,26 @@
+﻿
+[1/2] Generating solution: "I:\璺ㄥ钩鍙癨duilib_demo\build\vs2022_x64"
+      Mode: DUILIB_DEMO_REBUILD_DUILIB=OFF , Config: Debug
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.19045.
+-- [duilib_demo] 妯″紡锛氫娇鐢ㄩ缂栬瘧 duilib.dll锛堟棤闇€ Skia锛?-- Configuring done (0.1s)
+-- Generating done (2.1s)
+-- Build files have been written to: I:/璺ㄥ钩鍙?duilib_demo/build/vs2022_x64
+
+[2/2] Building Debug x64 ...
+閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.40+3e7442088
+
+  Checking File Globs
+  Deploying theme resources and XML layouts -> output/resources
+  Deploying duilib.dll -> output/
+  Auto build dll exports
+  PluginA.vcxproj -> I:\璺ㄥ钩鍙癨duilib_demo\output\PluginA.dll
+  Deploying PluginA.dll -^> output/plugins/
+  Auto build dll exports
+  PluginB.vcxproj -> I:\璺ㄥ钩鍙癨duilib_demo\output\PluginB.dll
+  Deploying PluginB.dll -^> output/plugins/
+  MainForm.cpp
+  plugin_center.vcxproj -> I:\璺ㄥ钩鍙癨duilib_demo\output\plugin_center.exe
+
+[Done] Output directory: "I:\璺ㄥ钩鍙癨duilib_demo\output"
+       plugin_center.exe , duilib.dll , resources\
+       plugins\PluginA.dll , plugins\PluginB.dll

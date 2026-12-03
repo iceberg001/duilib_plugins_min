@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="600,400" min_size="600,400"
+        caption="0,0,0,38" use_system_caption="false"
+        shadow_type="default" shadow_attached="true" size_box="4,4,4,4">
+    <!-- 列表行样式：ListBoxItem 只有设置了 selected_* 颜色才会绘制选中背景 -->
+    <Class name="demo_list_row"
+           height="30" text_padding="10,0,10,0"
+           text_color="#FF1F2329"
+           hovered_color="#FFF2F6FB"
+           pressed_color="#FFE8EEF7"
+           fade_hovered="false"
+           selected_normal_color="#FF4A90E2"
+           selected_normal_color_margin="2,1,2,1" selected_normal_color_round="4,4"
+           selected_hovered_color="#FF357ABD"
+           selected_hovered_color_margin="2,1,2,1" selected_hovered_color_round="4,4"
+           selected_text_color="#FFFFFFFF"/>
+    <VBox bkcolor="bg_window_main">
+        <HBox name="window_title_bar" width="stretch" height="38" bkcolor="bg_titlebar">
+            <Label text="插件中心" valign="center" margin="12,0,0,0" mouse_enabled="false"/>
+            <Control />
+            <Button class="btn_wnd_close_11" height="stretch" width="40" name="btn_window_close" margin="0,0,0,2"/>
+        </HBox>
+
+        <HBox padding="12" child_margin_x="12" width="stretch">
+            <!-- 左侧：插件导入与组件列表 -->
+            <VBox width="320" child_margin="8">
+                <HBox height="32" child_margin_x="8">
+                    <Button class="btn_global_blue_80x30" name="btn_import" text="导入插件 DLL" width="120" height="32"/>
+                    <Label text="已加载：" valign="center" margin="8,0,0,0" mouse_enabled="false"/>
+                    <Label name="plugin_count" text="0" valign="center" mouse_enabled="false"/>
+                </HBox>
+
+                <Label text="组件列表（选择后可查看描述并安装）" height="24" mouse_enabled="false"/>
+                <VListBox name="component_list" bkcolor="#FFFFFFFF" border_size="1" bordercolor="#FFD0D7DE"
+                          vscrollbar="true" height="200"/>
+
+                <VBox height="80" bkcolor="#FFF5F7FA" padding="8">
+                    <Label name="selected_component" text="未选择组件" height="24" mouse_enabled="false"/>
+                    <Label name="desc_text" text="从插件 DLL 导入组件后，这里显示组件描述。" height="48" mouse_enabled="false"/>
+                </VBox>
+
+                
+            </VBox>
+
+            <!-- 右侧：布局配置面板 -->
+            <VBox width="stretch" child_margin="8">
+                <Label text="布局配置" height="24" mouse_enabled="false"/>
+
+                <HBox height="32" child_margin_x="8">
+                    <Button class="btn_global_red_80x30" name="btn_split_h" text="水平切当前" width="100" height="32"/>
+                    <Button class="btn_global_red_80x30" name="btn_split_v" text="垂直切当前" width="100" height="32"/>
+                </HBox>
+
+                <HBox height="32" child_margin_x="8">
+                    <Button class="btn_global_red_80x30" name="btn_reset" text="重置布局" width="100" height="32"/>
+                    <Button class="btn_global_blue_80x30" name="btn_save_tab" text="保存页签" width="100" height="32"/>
+                </HBox>
+                <Button class="btn_global_blue_80x30" name="btn_install" text="安装到活动面板" width="160" height="32"/>
+                <Label text="操作说明：" height="24" mouse_enabled="false"/>
+                <Label text="1. 在主窗口点击面板选择活动面板" height="20" mouse_enabled="false"/>
+                <Label text="2. 使用水平/垂直切分按钮分割面板" height="20" mouse_enabled="false"/>
+                <Label text="3. 从左侧组件列表选择并安装组件" height="20" mouse_enabled="false"/>
+                <Label text="4. 保存页签后可在主窗口打开页签加载" height="20" mouse_enabled="false"/>
+            </VBox>
+        </HBox>
+    </VBox>
+</Window>

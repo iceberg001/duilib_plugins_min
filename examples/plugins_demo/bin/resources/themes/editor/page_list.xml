@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="400,500" caption="0,0,0,40">
+  <VBox>
+    <HBox height="40" bkcolor="#FF2B2B2B">
+      <Label text="页面列表" valign="vcenter" padding="10,0,0,0" textcolor="#FFFFFFFF"/>
+    </HBox>
+    <VBox padding="5">
+      <VListBox name="page_list" vscrollbar="true"/>
+    </VBox>
+  </VBox>
+</Window>

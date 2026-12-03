@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <HBox width="auto" height="auto">
+        <Label text="TabBox " height="28" valign="center"/>
+        <Label text_id="STRID_LAYOUT_TEST_TITLE" height="28" valign="center"/>
+        <Label text_id="STRID_LAYOUT_TABBOX_DESC" height="28" valign="center"/>
+    </HBox>
+    <TabCtrl class="tab_ctrl" tab_box_name="main_view_tab_test" selected_id="0">
+        <TabCtrlItem class="tab_ctrl_item" title_id="STRID_LAYOUT_TAB_ITEM1" close_button_class="" tab_box_item_index="0"/>
+        <TabCtrlItem class="tab_ctrl_item" title_id="STRID_LAYOUT_TAB_ITEM2" close_button_class="" tab_box_item_index="1"/>
+        <TabCtrlItem class="tab_ctrl_item" title_id="STRID_LAYOUT_TAB_ITEM3" close_button_class="" tab_box_item_index="2"/>
+    </TabCtrl>
+    <TabBox name="main_view_tab_test" bkcolor="white" selected_id="0">
+        <VBox bkcolor="bg_container">
+            <Label text_id="STRID_LAYOUT_PAGE1_CONTENT"/>
+        </VBox>
+        <VBox bkcolor="blue">
+            <Label text_id="STRID_LAYOUT_PAGE2_CONTENT"/>
+        </VBox>
+        <VBox bkcolor="green">
+            <Label text_id="STRID_LAYOUT_PAGE3_CONTENT"/>
+            <TabBox name="sub_view_tab" selected_id="2" bkcolor="Cornsilk">
+                <VBox name="sub_view_tab_page1" height="200" bkcolor="LightBlue">
+                    <Label text_id="STRID_LAYOUT_SUB_PAGE1_CONTENT"/>
+                </VBox>
+                <VBox name="sub_view_tab_page2" height="400" bkcolor="LightCoral">
+                    <Label text_id="STRID_LAYOUT_SUB_PAGE2_CONTENT"/>
+                    <Label text_id="STRID_LAYOUT_SUB_PAGE2_CONTENT"/>
+                </VBox>
+                <VBox name="sub_view_tab_page3" height="600" bkcolor="LightCyan">
+                    <Label text_id="STRID_LAYOUT_SUB_PAGE3_CONTENT" normal_text_color="black"/>
+                    <Label text_id="STRID_LAYOUT_SUB_PAGE3_CONTENT"  normal_text_color="black"/>
+                    <Label text_id="STRID_LAYOUT_SUB_PAGE3_CONTENT"  normal_text_color="black"/>
+                </VBox>
+            </TabBox>
+        </VBox>
+    </TabBox>
+</Window>

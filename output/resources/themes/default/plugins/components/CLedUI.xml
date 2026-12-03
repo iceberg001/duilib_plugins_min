@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <VBox padding="16,16,16,16">
+        <Label text="插件 A / LED 显示" font="system_bold_16" height="32"/>
+        <Label name="led_text" text="HELLO DUILIB" height="64" bkcolor="#FF111111"
+               text_color="#FF33FF66" font="system_bold_22" text_align="hcenter,vcenter"/>
+        <Button class="btn_global_blue_80x30" name="led_next" text="下一条"
+                width="100" height="32" margin="0,12,0,0"/>
+    </VBox>
+</Window>

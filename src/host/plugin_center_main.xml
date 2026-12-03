@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="960,640" min_size="640,400"
+        caption="0,0,0,38" use_system_caption="false"
+        sys_menu="true" sys_menu_rect="0,0,38,38"
+        shadow_type="default" shadow_attached="true" size_box="4,4,4,4">
+    <VBox bkcolor="bg_window_main">
+        <HBox name="window_title_bar" width="stretch" height="38" bkcolor="#FF343434">
+            <Label text="插件组件示例 - Plugin Center" valign="center" margin="12,0,0,0" mouse_enabled="false"/>
+            <Control />
+            <HBox width="auto" height="38">
+                <Button class="btn_wnd_min_11" height="32" width="40" name="btn_window_min" margin="0,2,0,2" valign="center"/>
+                <Box height="stretch" width="40" margin="0,2,0,2">
+                    <Button class="btn_wnd_max_11" height="32" width="stretch" name="btn_window_max"/>
+                    <Button class="btn_wnd_restore_11" height="32" width="stretch" name="btn_window_restore" visible="false"/>
+                </Box>
+                <Button class="btn_wnd_close_11" height="stretch" width="40" name="btn_window_close" margin="0,0,0,2"/>
+            </HBox>
+        </HBox>
+
+        <HBox height="52" bkcolor="bg_titlebar" padding="12,0,12,0" child_margin_x="10">
+            <Button class="btn_global_blue_80x30" name="btn_plugin_center" text="插件中心" width="100" height="32" valign="center"/>
+            <Button class="btn_global_blue_80x30" name="btn_open_tab" text="打开页签" width="100" height="32" valign="center"/>
+            <Label text="点击面板切换活动面板，拖动蓝色分隔条可调比例" margin="16,0,0,0" mouse_enabled="false" valign="center"/>
+        </HBox>
+        <Box name="content_area" bkcolor="bg_container" padding="10"/>
+    </VBox>
+</Window>

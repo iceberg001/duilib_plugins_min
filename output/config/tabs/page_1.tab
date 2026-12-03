@@ -1,0 +1,7 @@
+# duilib_demo tab layout v1
+# split <h|v> <ratio>   leaf <ComponentClass|->
+split h 0.5000
+  leaf CAddNodeUI
+  split v 0.5000
+    leaf CResultNodeUI
+    leaf CMessageLogUI

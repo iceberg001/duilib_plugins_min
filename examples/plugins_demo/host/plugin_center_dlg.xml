@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="640,480" min_size="480,360"
+        caption="0,0,0,38" use_system_caption="false"
+        shadow_type="default" shadow_attached="true" size_box="4,4,4,4">
+    <VBox bkcolor="bg_window_main">
+        <HBox name="window_title_bar" width="stretch" height="38" bkcolor="bg_titlebar">
+            <Label text="插件中心" valign="center" margin="12,0,0,0" mouse_enabled="false"/>
+            <Control />
+            <Button class="btn_wnd_close_11" height="stretch" width="40" name="btn_window_close" margin="0,0,0,2"/>
+        </HBox>
+
+        <VBox padding="12" child_margin="8">
+            <HBox height="32" child_margin_x="8">
+                <Button class="btn_global_blue_80x30" name="btn_import" text="导入插件 DLL" width="120" height="32"/>
+                <Button class="btn_global_white_80x30" name="btn_install" text="安装到活动面板" width="130" height="32"/>
+                <Label text="已加载插件：" valign="center" margin="16,0,0,0" mouse_enabled="false"/>
+                <Label name="plugin_count" text="0" valign="center" mouse_enabled="false"/>
+            </HBox>
+
+            <Label text="组件列表（选择后可查看描述并安装）" height="24" mouse_enabled="false"/>
+            <VListBox name="component_list" bkcolor="#FFFFFFFF" border_size="1" bordercolor="#FFD0D7DE"
+                      vscrollbar="true" height="220"/>
+
+            <VBox height="80" bkcolor="#FFF5F7FA" padding="8">
+                <Label name="selected_component" text="未选择组件" height="24" mouse_enabled="false"/>
+                <Label name="desc_text" text="从插件 DLL 导入组件后，这里显示组件描述。" height="48" mouse_enabled="false"/>
+            </VBox>
+        </VBox>
+    </VBox>
+</Window>

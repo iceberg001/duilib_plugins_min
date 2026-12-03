@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <VBox padding="16,16,16,16">
+        <Label text="插件 B / 消息监视器" font="system_bold_16" height="32"/>
+        <Label text="订阅总线上的所有消息：左侧加法结果、记事本广播文本都会显示在这里" height="28"/>
+        <RichEdit name="msg_log" text="等待组件消息…&#13;&#10;" multiline="true" readonly="true"
+                  bkcolor="#FFF5F5F5" border_size="1" bordercolor="#FF90A4AE" height="180"/>
+    </VBox>
+</Window>

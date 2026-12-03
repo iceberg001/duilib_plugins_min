@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="900,620" min_size="640,420"
+        caption="0,0,0,38" use_system_caption="false"
+        sys_menu="true" sys_menu_rect="0,0,38,38"
+        shadow_type="default" shadow_attached="true" size_box="4,4,4,4">
+    <VBox bkcolor="bg_window_main">
+        <HBox name="window_title_bar" width="stretch" height="38" bkcolor="bg_titlebar">
+            <Label name="tab_title" text="页签" valign="center" margin="12,0,0,0" mouse_enabled="false"/>
+            <Control />
+            <HBox width="auto" height="38" valign="center">
+                <Button class="btn_wnd_min_11" height="32" width="40" name="btn_window_min" margin="0,2,0,2"/>
+                <Box height="stretch" width="40" margin="0,2,0,2">
+                    <Button class="btn_wnd_max_11" height="32" width="stretch" name="btn_window_max"/>
+                    <Button class="btn_wnd_restore_11" height="32" width="stretch" name="btn_window_restore" visible="false"/>
+                </Box>
+                <Button class="btn_wnd_close_11" height="stretch" width="40" name="btn_window_close" margin="0,0,0,2"/>
+            </HBox>
+        </HBox>
+
+        <Box name="content_area" bkcolor="bg_container" padding="10"/>
+    </VBox>
+</Window>

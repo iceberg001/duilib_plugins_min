@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="1200,720" caption="0,0,0,40">
+  <VBox>
+    <HBox height="40" bkcolor="#FF2B2B2B">
+      <Label text="可视化页面编辑器" valign="vcenter" padding="10,0,0,0" textcolor="#FFFFFFFF"/>
+      <Button name="save_page_btn" text="保存页面" width="80" valign="vcenter" margin="0,0,10,0"/>
+      <Button name="load_plugin_btn" text="加载插件" width="80" valign="vcenter" margin="0,0,10,0"/>
+      <Button name="delete_btn" text="删除选中" width="80" valign="vcenter" margin="0,0,10,0"/>
+    </HBox>
+    <HBox>
+      <VBox width="180" bkcolor="#FFF0F0F0" padding="5">
+        <Label text="组件列表" height="24" textcolor="#FF000000"/>
+        <VListBox name="component_list" vscrollbar="true"/>
+      </VBox>
+      <VBox padding="5">
+        <Label text="画布" height="24" textcolor="#FF000000"/>
+        <VBox name="canvas" bkcolor="#FFFFFFFF" bordercolor="#FFCCCCCC" bordersize="1,1,1,1"/>
+      </VBox>
+      <VBox width="280" bkcolor="#FFF0F0F0" padding="5">
+        <Label text="画布组件" height="24" textcolor="#FF000000"/>
+        <VListBox name="canvas_component_list" height="150" vscrollbar="true"/>
+        <Label text="属性面板" height="24" textcolor="#FF000000" margin="0,10,0,0"/>
+        <VBox name="property_panel" vscrollbar="true"/>
+      </VBox>
+    </HBox>
+  </VBox>
+</Window>

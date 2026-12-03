@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <VBox padding="16,16,16,16">
+        <Label text="插件 B / 记事本" font="system_bold_16" height="32"/>
+        <RichEdit name="note_edit" text="可以在这里输入多行文本，然后点击“保存”写入插件中心目录。"
+                  multiline="true" bkcolor="#FFFFFFFF" border_size="1"
+                  bordercolor="#FFB0BEC5" height="220"/>
+        <HBox height="36" child_margin_x="8" margin="0,10,0,0">
+            <Button class="btn_global_blue_80x30" name="note_save" text="保存"
+                    width="80" height="32"/>
+            <Button class="btn_global_blue_80x30" name="note_broadcast" text="广播文本"
+                    width="90" height="32"/>
+            <Button class="btn_global_white_80x30" name="note_clear" text="清空"
+                    width="80" height="32"/>
+        </HBox>
+    </VBox>
+</Window>

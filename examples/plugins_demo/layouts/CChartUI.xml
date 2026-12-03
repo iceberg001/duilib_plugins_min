@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window>
+    <VBox padding="16,16,16,16">
+        <Label text="插件 B / 简单图表" font="system_bold_16" height="32"/>
+        <HBox height="180" child_margin_x="10" bkcolor="#FFFFFFFF" padding="12,8,12,8">
+            <Control name="chart_bar_0" width="32" bkcolor="#FF42A5F5" valign="bottom"/>
+            <Control name="chart_bar_1" width="32" bkcolor="#FF42A5F5" valign="bottom"/>
+            <Control name="chart_bar_2" width="32" bkcolor="#FF42A5F5" valign="bottom"/>
+            <Control name="chart_bar_3" width="32" bkcolor="#FF42A5F5" valign="bottom"/>
+            <Control name="chart_bar_4" width="32" bkcolor="#FF42A5F5" valign="bottom"/>
+            <Control name="chart_bar_5" width="32" bkcolor="#FF42A5F5" valign="bottom"/>
+        </HBox>
+        <Button class="btn_global_blue_80x30" name="chart_refresh" text="随机数据"
+                width="100" height="32" margin="0,12,0,0"/>
+    </VBox>
+</Window>
